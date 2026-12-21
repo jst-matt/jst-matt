@@ -1,6 +1,3 @@
- <p align="center">
-   <img src="black.png" width="7000">
-</p>
 
 <p align="center">
   <img src="gray (1).png" width="7000">
@@ -24,6 +21,4 @@
   <img src="c9011219321da4050d879d2a055ed05b.jpg" width="5000">
 </p>
 
-<p align="center">
-   <img src="black (1).png" width="7000">
-</p>
+
