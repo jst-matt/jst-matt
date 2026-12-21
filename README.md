@@ -1,11 +1,11 @@
 
 <p align="center">
-  <img src="gray (1).png" width="7000">
+  <img src="gray (1).png" width="9000">
 </p>
 
 
  <p align="center">
-  <img src="1000147849.png" width="600">
+  <img src="1000147849.png" width="500">
 </p>
 
 <p align="center">
