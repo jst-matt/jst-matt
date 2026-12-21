@@ -1,7 +1,12 @@
  <p align="center">
-  <img src="black.png" width="5000">
+   <img src="black.png" width="7000">
 </p>
- 
+
+<p align="center">
+  <img src="gray (1).png" width="7000">
+</p>
+
+
  heyy.. wsp im matt im 18, and im chill dw im friendly
 
 <p align="center">
@@ -20,5 +25,5 @@
 </p>
 
 <p align="center">
-  <img src="black.png (1)" width="5000">
+   <img src="black (1).png" width="7000">
 </p>
