@@ -20,7 +20,7 @@
   <img src="file_00000000afb0820780b885878e0a9a56.png" width="300">
 </p> 
 <p align="center">
-  <img src="file_00000000eb2c8211b6040e0c4bacde9f.png" width="300">
+  <img src=" " width="300">
 </p>
 
 
